@@ -1,6 +1,5 @@
 # PYTHON UTILITY SUITE V4.7
 # A PROGRAM BY KETANK
-# SPECIAL THANKS TO MANISH SIR FOR GIVING ME THIS OPPORTUNITY TO WORK ON THIS PROJECT
 import customtkinter as ctk
 import tkinter as tk
 from tkinter import messagebox, filedialog
@@ -1299,4 +1298,5 @@ def main():
         traceback.print_exc()
 
 if __name__ == "__main__":
+
     main()
